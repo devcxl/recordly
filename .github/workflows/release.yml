@@ -50,7 +50,7 @@ jobs:
           ls -lh pkg-out/
 
       - name: Upload .deb artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: recordly-deb-ubuntu-24.04
           path: pkg-out/*.deb
@@ -78,7 +78,7 @@ jobs:
           pkgrel: "1"
 
       - name: Upload AUR artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: recordly-aur
           path: .aur/out/*.pkg.tar.zst
