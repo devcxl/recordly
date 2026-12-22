@@ -1,0 +1,19 @@
+version: 2
+updates:
+  # Python 依赖（根目录 pyproject.toml）
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+
+  # 文档站点依赖（docs/pnpm-lock.yaml）
+  - package-ecosystem: "npm"
+    directory: "/docs"
+    schedule:
+      interval: "weekly"
+
+  # GitHub Actions 工作流与本地 Action
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
